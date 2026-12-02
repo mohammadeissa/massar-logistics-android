@@ -1,12 +1,12 @@
 {
-  "versionCode": 13,
-  "versionName": "1.12",
+  "versionCode": 14,
+  "versionName": "1.13",
   "apkUrl": "https://github.com/mohammadeissa/massar-logistics-android/releases/latest/download/massar-logistics.apk",
-  "apkUrlPinned": "https://github.com/mohammadeissa/massar-logistics-android/releases/download/v1.12/massar-logistics.apk",
+  "apkUrlPinned": "https://github.com/mohammadeissa/massar-logistics-android/releases/download/v1.13/massar-logistics.apk",
   "minVersionCode": 13,
-  "notes": "Delivery notes now scan like a scanner app: white paper, dark text, stamp colours kept, saved as one PDF.",
-  "notesAr": "إذن التسليم يُمسح الآن كماسح ضوئي: ورق أبيض ونص واضح مع الحفاظ على ألوان الختم، ويُحفظ كملف PDF واحد.",
-  "sha256": "0115fcca0568bc4c9509ec2048655a470bd9242f2dccf740251d8168ed0d13a7",
-  "sizeBytes": 34656211,
-  "publishedAt": "2026-11-21T05:14:42Z"
+  "notes": "Print or save single and bulk waybills from the brand view using the system share sheet.",
+  "notesAr": "اطبع أو احفظ بوليصة واحدة أو عدة بوالص من حساب البراند من خلال قائمة المشاركة.",
+  "sha256": "514524516140f351efefb2517c750836d5239c84574995ed3f40dc79210c8fe9",
+  "sizeBytes": 34901231,
+  "publishedAt": "2026-12-02T13:44:13Z"
 }
