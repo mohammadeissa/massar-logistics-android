@@ -1,12 +1,12 @@
 {
-  "versionCode": 14,
-  "versionName": "1.13",
+  "versionCode": 15,
+  "versionName": "1.14",
   "apkUrl": "https://github.com/mohammadeissa/massar-logistics-android/releases/latest/download/massar-logistics.apk",
-  "apkUrlPinned": "https://github.com/mohammadeissa/massar-logistics-android/releases/download/v1.13/massar-logistics.apk",
+  "apkUrlPinned": "https://github.com/mohammadeissa/massar-logistics-android/releases/download/v1.14/massar-logistics.apk",
   "minVersionCode": 13,
-  "notes": "Print or save single and bulk waybills from the brand view using the system share sheet.",
-  "notesAr": "اطبع أو احفظ بوليصة واحدة أو عدة بوالص من حساب البراند من خلال قائمة المشاركة.",
-  "sha256": "514524516140f351efefb2517c750836d5239c84574995ed3f40dc79210c8fe9",
-  "sizeBytes": 34901231,
-  "publishedAt": "2026-12-02T13:44:13Z"
+  "notes": "Assigned pickups now include the brand contact, pinned directions and a dedicated waybill scan batch.",
+  "notesAr": "تظهر الاستلامات المسندة إليك مع بيانات التواصل وموقع الاستلام ومسح البوالص لكل استلام.",
+  "sha256": "e7215675bde9158aae0ab58548d204118bbf05f263745845adb1201d28d3b21e",
+  "sizeBytes": 34901915,
+  "publishedAt": "2026-12-10T16:26:20Z"
 }
